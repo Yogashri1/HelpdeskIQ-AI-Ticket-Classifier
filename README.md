@@ -178,6 +178,9 @@ data/support_tickets.csv
 The independent test dataset is not used to fit the classifier.
 
 ---
+## Project Structure
+
+```text
 HelpdeskIQ/
 │
 ├── artifacts/
