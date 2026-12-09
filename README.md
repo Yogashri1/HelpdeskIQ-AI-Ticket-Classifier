@@ -63,10 +63,10 @@ The application combines a TF-IDF feature extraction pipeline and Logistic Regre
 
 
 ### Application Overview
-![HelpdeskIQ Overview](screenshots/overview.jpeg)
+![HelpdeskIQ Overview](screenshots/overview.png)
 
 ### Ticket Classifier
-![HelpdeskIQ Ticket Classifier](screenshots/ticket-classifier.jpeg)
+![HelpdeskIQ Ticket Classifier](screenshots/ticket-classifier.png)
 
 ### Model Insights
 ![HelpdeskIQ Model Insights](screenshots/model-insights.jpeg)
