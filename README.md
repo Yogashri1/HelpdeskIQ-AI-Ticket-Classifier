@@ -61,53 +61,16 @@ The application combines a TF-IDF feature extraction pipeline and Logistic Regre
 
 ---
 
-## Application Preview
 
-The dashboard contains five primary sections:
+### Application Overview
+![HelpdeskIQ Overview](screenshots/overview.png)
 
-| Section | Purpose |
-|---|---|
-| Overview | Displays dataset information and model performance |
-| Ticket Classifier | Accepts ticket descriptions and generates category predictions |
-| Model Insights | Presents evaluation metrics and confusion matrix |
-| Prediction History | Displays and exports predictions from the current session |
-| Project Guide | Explains the workflow, setup, and application limitations |
-
-### Add your screenshots
-
-Create a folder named `screenshots` in the project root.
-
-Recommended screenshot files:
-
-```text
-screenshots/
-├── overview.png
-├── ticket-classifier.png
-├── prediction-result.png
-├── model-insights.png
-└── prediction-history.png
-```
-
-After capturing the screenshots, add them to this repository and use the following Markdown to display them:
-
-```markdown
-### Dashboard Overview
-![HelpdeskIQ Dashboard](screenshots/overview.png)
-
-### Ticket Classification
-![Ticket Classifier](screenshots/ticket-classifier.png)
-
-### Prediction Result
-![Classification Result](screenshots/prediction-result.png)
+### Ticket Classifier
+![HelpdeskIQ Ticket Classifier](screenshots/ticket-classifier.png)
 
 ### Model Insights
-![Model Evaluation](screenshots/model-insights.png)
+![HelpdeskIQ Model Insights](screenshots/model-insights.png)
 
-### Prediction History
-![Prediction History](screenshots/prediction-history.png)
-```
-
-Replace these image references with the screenshots you actually capture. Do not add placeholder images as if they were real application screenshots.
 
 ---
 
@@ -215,10 +178,6 @@ data/support_tickets.csv
 The independent test dataset is not used to fit the classifier.
 
 ---
-
-## Project Structure
-
-```text
 HelpdeskIQ/
 │
 ├── artifacts/
@@ -235,21 +194,23 @@ HelpdeskIQ/
 │   ├── support_tickets.csv
 │   └── independent_test_tickets.csv
 │
-├── docs/
-│   ├── PROJECT_NOTES.md
-│   └── RESUME_BULLET_GUIDANCE.md
-│
 ├── frontend/
 │   ├── public/
 │   │   └── logo.svg
 │   ├── src/
-│   │   ├── api.js
 │   │   ├── App.jsx
+│   │   ├── api.js
 │   │   ├── main.jsx
 │   │   └── styles.css
 │   ├── index.html
 │   ├── package.json
+│   ├── package-lock.json
 │   └── vite.config.js
+│
+├── screenshots/
+│   ├── overview.png
+│   ├── ticket-classifier.png
+│   └── model-insights.png
 │
 ├── src/
 │   ├── __init__.py
@@ -263,16 +224,14 @@ HelpdeskIQ/
 │   └── test_model.py
 │
 ├── .gitignore
+├── README.md
 ├── requirements.txt
 ├── requirements-dev.txt
 ├── setup_windows.bat
 ├── OPEN_SETUP.bat
-├── train_model.bat
 ├── run_app.bat
 ├── run_tests.bat
-├── START_HERE.txt
-└── README.md
-```
+└── train_model.bat
 
 ---
 
@@ -295,16 +254,18 @@ Internet access is required during initial dependency installation.
 
 ### 1. Download the repository
 
-Clone the repository:
+## Clone the Repository
+
+Clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HelpdeskIQ-ML-Ticket-Classifier.git
+git clone https://github.com/Yogashri1/HelpdeskIQ-AI-Ticket-Classifier.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd HelpdeskIQ-ML-Ticket-Classifier
+cd HelpdeskIQ-AI-Ticket-Classifier
 ```
 
 Alternatively, download the repository as a ZIP from GitHub and extract it.
