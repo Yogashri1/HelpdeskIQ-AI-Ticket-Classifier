@@ -211,9 +211,9 @@ HelpdeskIQ/
 │   └── vite.config.js
 │
 ├── screenshots/
-│   ├── overview.png
-│   ├── ticket-classifier.png
-│   └── model-insights.png
+│   ├── overview.jpeg
+│   ├── ticket-classifier.jpeg
+│   └── model-insights.jpeg
 │
 ├── src/
 │   ├── __init__.py
@@ -238,6 +238,7 @@ HelpdeskIQ/
 
 ---
 
+---
 ## Getting Started
 
 ### Prerequisites
