@@ -235,10 +235,9 @@ HelpdeskIQ/
 ├── run_app.bat
 ├── run_tests.bat
 └── train_model.bat
-
+```
 ---
 
----
 ## Getting Started
 
 ### Prerequisites
